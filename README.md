@@ -122,3 +122,8 @@ To replace the default developer placeholder with your personal photo, simply co
 frontend/src/assets/intzar-profile.jpg
 ```
 The circular frame, glowing border, and hover animations will immediately adapt to your new image!
+
+## Deployment
+
+- **Render:** Create a Blueprint from this repository and deploy `render.yaml`. The backend health check is `/api/health`.
+- **Netlify:** Import this repository. `netlify.toml` configures the frontend build and routes `/api/*` requests through the Render backend.
